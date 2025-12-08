@@ -92,9 +92,6 @@ const Footer = () => {
                 <FaYoutube size={15} />
               </a>
 
-              <a href="#" className="w-8 h-8 bg-[#97f03d] rounded-lg flex items-center justify-center text-black hover:bg-[#7cc32f]">
-                <FaLinkedinIn size={15} />
-              </a>
 
             </div>
 

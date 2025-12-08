@@ -184,11 +184,11 @@ const Navbar = () => {
                         </div>
                     </div>
                     <div className="flex gap-2 mt-2 sm:mt-0">
-                        {[FaFacebookF, FaTwitter, FaInstagram, FaYoutube].map((Icon, i) => (
+                        {[FaFacebookF, FaInstagram, FaYoutube].map((Icon, i) => (
                             <a
                                 key={i}
                                 href="#"
-                                className="w-7 h-7 bg-[#49b94e] flex items-center justify-center text-white text-xs rounded hover:opacity-80 transition"
+                                className="w-7 h-7 bg-white flex items-center justify-center text-black text-xs rounded hover:bg-[#49b94e] transition"
                             >
                                 <Icon className="w-3 h-3" />
                             </a>
