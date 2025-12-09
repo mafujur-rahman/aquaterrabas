@@ -1,9 +1,10 @@
-import React from "react";
+"use client";
+import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import { Check, Feather, Tent, Sparkles, Leaf } from "lucide-react";
+import { gsap } from "gsap";
 
 const features = ["Local Source", "Expert Works", "Licensed Livestocks"];
-
 const logos = [
   { Icon: Feather, text: "logoipsum" },
   { Icon: Tent, text: "logoipsum" },
@@ -12,6 +13,25 @@ const logos = [
 ];
 
 const BestForYou = () => {
+  const logosWrapperRef = useRef(null);
+
+  useEffect(() => {
+    const wrapper = logosWrapperRef.current;
+
+    // Animate continuously using GSAP timeline
+    const totalWidth = wrapper.scrollWidth / 2; 
+
+    gsap.to(wrapper, {
+      x: `-${totalWidth}px`,
+      duration: 14, 
+      ease: "linear",
+      repeat: -1,
+    });
+  }, []);
+
+
+  const repeatedLogos = [...logos, ...logos, ...logos, ...logos]; 
+
   return (
     <section
       className="relative flex items-center min-h-[60vh] mt-[100px] font-inter text-white"
@@ -21,7 +41,6 @@ const BestForYou = () => {
         backgroundPosition: "center",
       }}
     >
-      {/* Overlay */}
       <div className="absolute inset-0 bg-[#111111]/95"></div>
 
       <div className="relative z-10 w-full px-[20px] md:px-[30px] lg:px-[30px] xl:max-w-7xl xl:mx-auto py-12 sm:py-16">
@@ -73,19 +92,24 @@ const BestForYou = () => {
           </div>
         </div>
 
-        {/* Logos */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 justify-items-center pt-12 sm:pt-14">
-          {logos.map((logo, index) => (
-            <div
-              key={index}
-              className="flex flex-col sm:flex-row items-center justify-center p-2 gap-2"
-            >
-              <logo.Icon className="w-10 h-10 sm:w-12 sm:h-12 text-[#97f03d]" />
-              <span className="text-sm sm:text-xl font-bold text-[#97f03d] uppercase">
-                {logo.text}
-              </span>
-            </div>
-          ))}
+        {/* Logos sliding */}
+        <div className="overflow-hidden w-full pt-12 sm:pt-14">
+          <div
+            ref={logosWrapperRef}
+            className="flex gap-6 whitespace-nowrap"
+          >
+            {repeatedLogos.map((logo, index) => (
+              <div
+                key={index}
+                className="flex flex-col sm:flex-row items-center justify-center p-2 gap-2 min-w-[120px]"
+              >
+                <logo.Icon className="w-10 h-10 sm:w-12 sm:h-12 text-[#97f03d]" />
+                <span className="text-sm sm:text-xl font-bold text-[#97f03d] uppercase">
+                  {logo.text}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

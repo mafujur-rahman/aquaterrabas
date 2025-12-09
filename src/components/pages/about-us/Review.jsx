@@ -37,21 +37,21 @@ export function Review() {
                 <ReviewCard
                     name="Donna Yen"
                     role="Freelancer"
-                    img="/images/person.jpg"
+                    img="/images/person-1.jpg"
                     rating={5}
                     reviewText="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus."
                 />
                 <ReviewCard
                     name="Alec Misko"
                     role="Freelancer"
-                    img="/images/allec.jpg"
+                    img="/images/person-2.jpg"
                     rating={5}
                     reviewText="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus."
                 />
                 <ReviewCard
                     name="Tom Hans"
                     role="Freelancer"
-                    img="/images/tom.jpg"
+                    img="/images/person-3.jpg"
                     rating={5}
                     reviewText="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus."
                 />

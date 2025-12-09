@@ -8,7 +8,7 @@ const teamMembers = [
         id: 1,
         name: "Josh Brohardt",
         title: "Aquarium Builder",
-        image: "/images/tom.jpg",
+        image: "/images/person-2.jpg",
         socials: [
             { icon: Facebook, href: "#" },
             { icon: Twitter, href: "#" },
@@ -19,7 +19,7 @@ const teamMembers = [
         id: 2,
         name: "Mell Hebrt",
         title: "Aquarium Builder",
-        image: "/images/allec.jpg",
+        image: "/images/person-4.jpg",
         socials: [
             { icon: Facebook, href: "#" },
             { icon: Twitter, href: "#" },
@@ -30,7 +30,7 @@ const teamMembers = [
         id: 3,
         name: "Jonna Habrd",
         title: "Aquarium Builder",
-        image: "/images/jonnah.jpg",
+        image: "/images/person-1.jpg",
         socials: [
             { icon: Facebook, href: "#" },
             { icon: Twitter, href: "#" },
@@ -53,16 +53,17 @@ const TeamCard = ({ member }) => (
 
         {/* Photo */}
         <div className="relative mb-5">
-            <div className="rounded-full p-1 border-4 border-[#49b94e]">
+            <div className="w-[150px] h-[150px] rounded-full border-4 border-[#49b94e] overflow-hidden">
                 <Image
                     src={member.image}
                     alt={member.name}
                     width={150}
                     height={150}
-                    className="rounded-full object-cover"
+                    className="w-full h-full object-cover"
                 />
             </div>
         </div>
+
 
         {/* Social Icons */}
         <div className="flex space-x-2 mb-4">

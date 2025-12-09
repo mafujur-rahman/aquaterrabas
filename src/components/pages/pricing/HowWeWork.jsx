@@ -60,10 +60,10 @@ const HowWeWork = () => {
                 <div className="lg:w-1/2 flex justify-center lg:justify-end w-full">
                     <div className="relative w-full sm:max-w-md lg:max-w-none lg:w-[450px] h-[400px] sm:h-[500px] lg:h-[550px] rounded-lg overflow-hidden shadow-xl">
                         <Image
-                            src="/images/how-we-work.jpg"
+                            src="/images/how-we-work-3.jpg"
                             alt="Man working with glass"
                             fill
-                            className="rounded-lg object-cover"
+                            className="rounded-lg object-cover object-top"
                         />
                     </div>
                 </div>

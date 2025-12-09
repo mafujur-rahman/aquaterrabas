@@ -7,13 +7,13 @@ const data = [
     id: 1,
     title: "Dont bother do it yourself",
     desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nisi mauris, lacinia eu lacinia ac, rutrum ac dolor.",
-    img: "/images/help-1.jpg",
+    img: "/images/help-3.jpg",
   },
   {
     id: 2,
     title: "We are here ready to help",
     desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus nisi mauris, lacinia eu lacinia ac, rutrum ac dolor.",
-    img: "/images/help-2.jpg",
+    img: "/images/help-4.jpg",
   },
 ];
 
@@ -46,7 +46,7 @@ const HelpSection = () => {
                   alt={item.title}
                   width={700}
                   height={450}
-                  className="rounded-2xl object-cover w-full h-auto"
+                  className="rounded-2xl object-cover object-top w-full h-auto"
                 />
               </div>
 

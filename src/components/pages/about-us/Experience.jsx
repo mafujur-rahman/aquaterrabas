@@ -73,7 +73,7 @@ export function Experience() {
                     {/* Left Image */}
                     <div className="relative overflow-hidden rounded-3xl shadow-lg">
                         <Image
-                            src="/images/why-choose-us.jpg"
+                            src="/images/why-choose-us-2.jpg"
                             alt="Experienced Team"
                             width={700}
                             height={450}

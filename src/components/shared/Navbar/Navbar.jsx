@@ -14,7 +14,7 @@ import {
     FaInstagram,
     FaYoutube,
 } from "react-icons/fa";
-import { CiLock } from "react-icons/ci";
+import { CgProfile } from "react-icons/cg";
 
 const Navbar = () => {
     const [open, setOpen] = useState(false);
@@ -32,17 +32,10 @@ const Navbar = () => {
             dropdown: [{ name: "Team", path: "/team" }],
         },
         { name: "Service", path: "/service", hasDropdown: false },
-        {
-            name: "Pages",
-            path: "#",
-            hasDropdown: true,
-            dropdown: [
-                { name: "Shop", path: "/shop" },
-                { name: "Pricing", path: "/pricing" },
-                { name: "Gallery", path: "/gallery" },
-                { name: "FAQ", path: "/faq" },
-            ],
-        },
+        { name: "Shop", path: "/shop", hasDropdown: false },
+        { name: "Pricing", path: "/pricing", hasDropdown: false },
+        { name: "Gallery", path: "/gallery", hasDropdown: false },
+
         { name: "Contact", path: "/contact", hasDropdown: false },
     ];
 
@@ -61,15 +54,13 @@ const Navbar = () => {
             {/* Navbar */}
             <nav className="px-[20px] md:px-[30px] lg:px-[30px] xl:max-w-7xl xl:mx-auto flex justify-between items-center py-4 relative">
                 {/* Logo */}
-                <div className="flex items-center">
-                    <div className="w-20 h-20 relative mr-3">
-                        <Image
-                            src="/images/aqua-logo.png"
-                            alt="AQUASSA Logo"
-                            fill
-                            className="object-contain"
-                        />
-                    </div>
+                <div className="w-42 h-16 relative ">
+                    <Image
+                        src="/images/aqua-logo-2.png"
+                        alt="AQUASSA Logo"
+                        fill
+                        className="object-contain"
+                    />
                 </div>
 
                 {/* Desktop Menu */}
@@ -78,11 +69,10 @@ const Navbar = () => {
                         <div key={item.name} className="relative group">
                             <button
                                 onClick={() => handleNavigation(item.path)}
-                                className={`flex items-center gap-1 py-2 text-sm font-medium transition cursor-pointer ${
-                                    getActiveNav() === item.name
+                                className={`flex items-center gap-1 py-2 text-sm font-medium transition cursor-pointer ${getActiveNav() === item.name
                                         ? "text-[#97f03d]"
                                         : "text-gray-100 hover:text-white"
-                                }`}
+                                    }`}
                             >
                                 {item.name}
                                 {item.hasDropdown && <FaChevronDown className="w-3 h-3" />}
@@ -109,10 +99,10 @@ const Navbar = () => {
                         </div>
                     ))}
 
-                    {/* Lock Button */}
-                    <button className="w-12 h-12 bg-[#97f03d] flex items-center justify-center rounded-lg transition hover:bg-transparent">
-                        <CiLock className="w-5 h-5 text-gray-900 hover:text-[#97f03d] transition" />
-                    </button>
+                    {/* profile */}
+                    <a href="/log-in" className=" flex items-center justify-center rounded-lg transition hover:bg-transparent">
+                        <CgProfile className="w-8 h-8 text-[#97f03d] transition" />
+                    </a>
                 </div>
 
                 {/* Mobile Menu Button */}
@@ -132,15 +122,14 @@ const Navbar = () => {
                                     onClick={() =>
                                         item.hasDropdown
                                             ? setMobileDropdown(
-                                                  mobileDropdown === item.name ? null : item.name
-                                              )
+                                                mobileDropdown === item.name ? null : item.name
+                                            )
                                             : handleNavigation(item.path)
                                     }
-                                    className={`flex items-center justify-between w-full py-3 text-left ${
-                                        getActiveNav() === item.name
+                                    className={`flex items-center justify-between w-full py-3 text-left ${getActiveNav() === item.name
                                             ? "text-[#97f03d]"
                                             : "text-gray-100"
-                                    }`}
+                                        }`}
                                 >
                                     {item.name}
                                     {item.hasDropdown && <FaChevronDown className="w-3 h-3" />}
@@ -180,7 +169,7 @@ const Navbar = () => {
                         </div>
                         <div className="flex items-center gap-1.5">
                             <FaEnvelope className="w-4 h-4" />
-                            <p>Admin@gmail.com</p>
+                            <p>info@aquaterrabass.com</p>
                         </div>
                     </div>
                     <div className="flex gap-2 mt-2 sm:mt-0">

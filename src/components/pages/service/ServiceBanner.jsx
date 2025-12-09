@@ -10,7 +10,7 @@ export function ServiceBanner() {
             {/* Content */}
             <div className="text-center text-white relative z-10">
                 <h1 className="text-5xl font-bold">Service</h1>
-                <p className="text-sm mt-5">Lorem ipsum dolor sit amet.</p>
+                <p className="text-sm mt-5">Home | Service</p>
             </div>
         </div>
     );
