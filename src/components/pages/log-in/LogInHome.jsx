@@ -6,9 +6,7 @@ import Footer from '@/components/shared/Footer/Footer';
 const LogInHome = () => {
     return (
         <div>
-            <Navbar />
             <Login />
-            <Footer />
         </div>
     );
 };

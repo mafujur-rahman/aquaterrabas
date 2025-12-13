@@ -8,11 +8,9 @@ import { GetInTouch } from '../home/getInTouch/GetInTouch';
 const FAQHome = () => {
     return (
         <div>
-            <Navbar />
             <FAQBanner />
             <FAQArea />
             <GetInTouch />
-            <Footer />
         </div>
     );
 };

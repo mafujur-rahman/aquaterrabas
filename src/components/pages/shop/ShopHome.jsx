@@ -7,10 +7,8 @@ import ShopArea from './ShopArea';
 const ShopHome = () => {
     return (
         <div>
-            <Navbar />
             <ShopBanner />
             <ShopArea />
-            <Footer />
         </div>
     );
 };

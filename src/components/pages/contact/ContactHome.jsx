@@ -8,11 +8,9 @@ import Map from './Map';
 const ContactHome = () => {
     return (
         <div>
-            <Navbar />
             <ContactBanner />
             <ContactArea />
             <Map />
-            <Footer />
         </div>
     );
 };

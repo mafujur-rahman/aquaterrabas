@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 // ⭐ Star Rating
 const StarRating = ({ rating }) => {
@@ -7,9 +8,8 @@ const StarRating = ({ rating }) => {
       {[...Array(5)].map((_, i) => (
         <svg
           key={i}
-          className={`w-4 h-4 ${
-            i < rating ? "text-yellow-400" : "text-gray-300"
-          }`}
+          className={`w-4 h-4 ${i < rating ? "text-yellow-400" : "text-gray-300"
+            }`}
           fill="currentColor"
           viewBox="0 0 20 20"
         >
@@ -47,12 +47,14 @@ const ProductCard = ({ product }) => {
       {/* Hover Icons */}
       <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4">
         {/* View Icon */}
-        <button className="w-12 h-12 rounded-full bg-[#49b94e] hover:bg-[#97f03d] shadow flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-          <svg className="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
-            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-            <path d="M2.458 12C3.732 7.943 7.523 5 12 5s8.268 2.943 9.542 7c-1.274 4.057-5.065 7-9.542 7s-8.268-2.943-9.542-7z" />
-          </svg>
-        </button>
+        <Link href={`/product/${product.id}`}>
+          <button className="w-12 h-12 rounded-full bg-[#49b94e] hover:bg-[#97f03d] cursor-pointer shadow flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
+            <svg className="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
+              <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path d="M2.458 12C3.732 7.943 7.523 5 12 5s8.268 2.943 9.542 7c-1.274 4.057-5.065 7-9.542 7s-8.268-2.943-9.542-7z" />
+            </svg>
+          </button>
+        </Link>
 
         {/* Cart Icon */}
         <button className="w-12 h-12 rounded-full bg-[#49b94e] hover:bg-[#97f03d] shadow flex items-center justify-center opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 delay-100">

@@ -14,7 +14,6 @@ import Navbar from "@/components/shared/Navbar/Navbar";
 export default function Home() {
   return (
     <div>
-      <Navbar />
       <Banner />
       <About />
       <Achievement />
@@ -24,7 +23,6 @@ export default function Home() {
       <Testimonial />
       <Gallery />
       <GetInTouch />
-      <Footer />
     </div>
   );
 }

@@ -1,0 +1,19 @@
+{
+  "Aquatic Plant": [
+    { "id": 1, "image": "/images/shop/plant-1.jpg", "name": "Hygrophila Pinnatifida", "rating": 5, "price": "$4.00", "category" : "plant" },
+    { "id": 2, "image": "/images/shop/plant-2.jpg", "name": "Hygrophila Corymbosa", "rating": 5, "price": "$7.50", "category" : "plant" },
+    { "id": 3, "image": "/images/shop/plant-3.jpg", "name": "Pistia Stratiotes", "rating": 5, "price": "$3.00", "category" : "plant" },
+    { "id": 4, "image": "/images/shop/plant-4.jpg", "name": "Microsorum Pteropus", "rating": 4, "price": "$5.00", "category" : "plant" }
+  ],
+  "Fish and Shrimp": [
+    { "id": 5, "image": "/images/shop/fish-1.jpg", "name": "Kryptopterus Biccifhis", "rating": 5, "price": "$3.00" , "category" : "fish"},
+    { "id": 6, "image": "/images/shop/fish-2.jpg", "name": "Hyphessobrycon Bentosi", "rating": 5, "price": "$1.00" , "category" : "fish" },
+    { "id": 7, "image": "/images/shop/fish-3.jpg", "name": "Neocaridina Heteropoda", "rating": 5, "price": "$2.00" , "category" : "fish" },
+    { "id": 8, "image": "/images/shop/fish-4.jpg", "name": "Hemigrammus Bleheri", "rating": 5, "price": "$1.00" , "category" : "fish" }
+  ],
+  "Tools": [
+    { "id": 9, "image": "/images/shop/tool-1.jpg", "name": "Heater", "rating": 5, "price": "$5.00" , "category" : "tool" },
+    { "id": 10, "image": "/images/shop/tool-2.jpg", "name": "Pump", "rating": 5, "price": "$3.00", "category" : "tool" },
+    { "id": 11, "image": "/images/shop/tool-3.jpg", "name": "Filter", "rating": 5, "price": "$5.00", "category" : "tool" }
+  ]
+}

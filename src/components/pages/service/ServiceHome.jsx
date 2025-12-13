@@ -10,13 +10,11 @@ import { GetInTouch } from '../home/getInTouch/GetInTouch';
 const ServiceHome = () => {
     return (
         <div>
-            <Navbar />
             <ServiceBanner />
             <ServiceAbout />
             <OurService />
             <PopularProducts />
             <GetInTouch />
-            <Footer />
         </div>
     );
 };

@@ -10,13 +10,11 @@ import HowWeWork from './HowWeWork';
 const PricingHome = () => {
     return (
         <div>
-            <Navbar />
             <PricingBanner />
             <PlanSection />
             <Achievement />
             <HowWeWork />
             <GetInTouch />
-            <Footer />
         </div>
     );
 };

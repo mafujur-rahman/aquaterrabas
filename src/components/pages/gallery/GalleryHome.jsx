@@ -7,10 +7,8 @@ import FishGallery from './FishGallery';
 const GalleryHome = () => {
     return (
         <div>
-            <Navbar />
             <GalleryBanner />
             <FishGallery />
-            <Footer />
         </div>
     );
 };
