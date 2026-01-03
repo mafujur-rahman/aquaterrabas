@@ -13,24 +13,24 @@ const logos = [
 ];
 
 const BestForYou = () => {
-  const logosWrapperRef = useRef(null);
+  // const logosWrapperRef = useRef(null);
 
-  useEffect(() => {
-    const wrapper = logosWrapperRef.current;
+  // useEffect(() => {
+  //   const wrapper = logosWrapperRef.current;
 
-    // Animate continuously using GSAP timeline
-    const totalWidth = wrapper.scrollWidth / 2; 
+  //   // Animate continuously using GSAP timeline
+  //   const totalWidth = wrapper.scrollWidth / 2; 
 
-    gsap.to(wrapper, {
-      x: `-${totalWidth}px`,
-      duration: 14, 
-      ease: "linear",
-      repeat: -1,
-    });
-  }, []);
+  //   gsap.to(wrapper, {
+  //     x: `-${totalWidth}px`,
+  //     duration: 14, 
+  //     ease: "linear",
+  //     repeat: -1,
+  //   });
+  // }, []);
 
 
-  const repeatedLogos = [...logos, ...logos, ...logos, ...logos]; 
+  // const repeatedLogos = [...logos, ...logos, ...logos, ...logos]; 
 
   return (
     <section
@@ -49,7 +49,7 @@ const BestForYou = () => {
           <div className="lg:w-1/2 flex w-full">
             <div className="w-full max-h-[700px] rounded-2xl shadow-2xl overflow-hidden">
               <Image
-                src="/images/best-for-you.jpg"
+                src="/images/best-for-u.jpg"
                 alt="Aquarium with red fish and green plants"
                 width={600}
                 height={700}
@@ -93,7 +93,7 @@ const BestForYou = () => {
         </div>
 
         {/* Logos sliding */}
-        <div className="overflow-hidden w-full pt-12 sm:pt-14">
+        {/* <div className="overflow-hidden w-full pt-12 sm:pt-14">
           <div
             ref={logosWrapperRef}
             className="flex gap-6 whitespace-nowrap"
@@ -110,7 +110,7 @@ const BestForYou = () => {
               </div>
             ))}
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

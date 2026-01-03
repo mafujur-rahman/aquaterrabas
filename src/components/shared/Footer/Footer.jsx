@@ -32,19 +32,17 @@ const Footer = () => {
           <div className="flex flex-col items-center md:items-start">
             <ul className="space-y-2 text-center md:text-left">
               <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Home</a></li>
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">About Us</a></li>
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Service</a></li>
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Price</a></li>
+              <li><a href="/about-us" className="hover:text-gray-300 text-base sm:text-lg">About Us</a></li>
+              <li><a href="/service" className="hover:text-gray-300 text-base sm:text-lg">Service</a></li>
             </ul>
           </div>
 
           {/* Services */}
           <div className="flex flex-col items-center md:items-start">
             <ul className="space-y-2 text-center md:text-left">
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Service</a></li>
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Pricing</a></li>
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Gallery</a></li>
-              <li><a href="#" className="hover:text-gray-300 text-base sm:text-lg">Contact</a></li>
+              <li><a href="/pricing" className="hover:text-gray-300 text-base sm:text-lg">Pricing</a></li>
+              <li><a href="/gallery" className="hover:text-gray-300 text-base sm:text-lg">Gallery</a></li>
+              <li><a href="/contact" className="hover:text-gray-300 text-base sm:text-lg">Contact</a></li>
             </ul>
           </div>
 
@@ -57,7 +55,7 @@ const Footer = () => {
               <svg className="w-4 h-4 text-[#97f03d]" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
               </svg>
-              <span>4934 Blackwell Street, SA</span>
+              <span>20 Allée des Piboules, Résidence Les Belenos, 13800 Istres</span>
             </div>
 
             {/* Phone */}
@@ -65,7 +63,7 @@ const Footer = () => {
               <svg className="w-4 h-4 text-[#97f03d]" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.774a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
               </svg>
-              <span>907-322-6727</span>
+              <span>+33662023969</span>
             </div>
 
             {/* Email */}
@@ -102,7 +100,7 @@ const Footer = () => {
 
       {/* Copyright */}
       <div className="bg-[#97f03d] mt-8 py-4 text-center text-black text-sm sm:text-md">
-        <p>Copyright © 2025. All rights reserved.</p>
+        <p>Copyright © {new Date().getFullYear()}. All rights reserved.</p>
       </div>
     </footer>
   );

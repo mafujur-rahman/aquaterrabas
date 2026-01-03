@@ -15,6 +15,7 @@ import {
     FaYoutube,
 } from "react-icons/fa";
 import { CgProfile } from "react-icons/cg";
+import Link from "next/link";
 
 const Navbar = () => {
     const [open, setOpen] = useState(false);
@@ -25,18 +26,11 @@ const Navbar = () => {
 
     const navItems = [
         { name: "Home", path: "/", hasDropdown: false },
-        {
-            name: "About Us",
-            path: "/about-us",
-            hasDropdown: true,
-            dropdown: [{ name: "Team", path: "/team" }],
-        },
+        { name: "About Us", path: "/about-us", hasDropdown: false },
         { name: "Service", path: "/service", hasDropdown: false },
-        { name: "Shop", path: "/shop", hasDropdown: false },
         { name: "Pricing", path: "/pricing", hasDropdown: false },
         { name: "Gallery", path: "/gallery", hasDropdown: false },
 
-        { name: "Contact", path: "/contact", hasDropdown: false },
     ];
 
     const getActiveNav = () => {
@@ -53,15 +47,18 @@ const Navbar = () => {
         <header className="w-full bg-[#212121]">
             {/* Navbar */}
             <nav className="px-[20px] md:px-[30px] lg:px-[30px] xl:max-w-7xl xl:mx-auto flex justify-between items-center py-4 relative">
-                {/* Logo */}
-                <div className="w-42 h-16 relative ">
-                    <Image
-                        src="/images/aqua-logo-2.png"
-                        alt="AQUASSA Logo"
-                        fill
-                        className="object-contain"
-                    />
+                <div className="relative w-40 h-16">
+                    <Link href={"/"}>
+                        <Image
+                            src="/images/aqua-logo-2.png"
+                            alt="AQUASSA Logo"
+                            fill
+                            className="object-contain object-left"
+                            priority
+                        />
+                    </Link>
                 </div>
+
 
                 {/* Desktop Menu */}
                 <div className="hidden md:flex items-center space-x-8">
@@ -70,8 +67,8 @@ const Navbar = () => {
                             <button
                                 onClick={() => handleNavigation(item.path)}
                                 className={`flex items-center gap-1 py-2 text-sm font-medium transition cursor-pointer ${getActiveNav() === item.name
-                                        ? "text-[#97f03d]"
-                                        : "text-gray-100 hover:text-white"
+                                    ? "text-[#97f03d]"
+                                    : "text-gray-100 hover:text-white"
                                     }`}
                             >
                                 {item.name}
@@ -100,7 +97,7 @@ const Navbar = () => {
                     ))}
 
                     {/* profile */}
-                    <a href="/log-in" className=" flex items-center justify-center rounded-lg transition hover:bg-transparent">
+                    <a href="/contact" className=" flex items-center justify-center rounded-lg transition hover:bg-transparent">
                         <CgProfile className="w-8 h-8 text-[#97f03d] transition" />
                     </a>
                 </div>
@@ -127,8 +124,8 @@ const Navbar = () => {
                                             : handleNavigation(item.path)
                                     }
                                     className={`flex items-center justify-between w-full py-3 text-left ${getActiveNav() === item.name
-                                            ? "text-[#97f03d]"
-                                            : "text-gray-100"
+                                        ? "text-[#97f03d]"
+                                        : "text-gray-100"
                                         }`}
                                 >
                                     {item.name}
@@ -161,11 +158,11 @@ const Navbar = () => {
                     <div className="flex flex-wrap justify-center sm:justify-start items-center gap-4 sm:gap-6 font-semibold">
                         <div className="flex items-center gap-1">
                             <FaMapMarkerAlt className="w-4 h-4" />
-                            <p>4934 Blackwell Street, SA</p>
+                            <p>20 Allée des Piboules, Résidence Les Belenos, 13800 Istres</p>
                         </div>
                         <div className="flex items-center gap-1.5">
                             <FaPhone className="w-4 h-4" />
-                            <p>901-323-6727</p>
+                            <p>+33662023969</p>
                         </div>
                         <div className="flex items-center gap-1.5">
                             <FaEnvelope className="w-4 h-4" />

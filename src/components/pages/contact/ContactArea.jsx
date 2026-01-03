@@ -31,7 +31,7 @@ export default function ContactArea() {
                                 </div>
                                 <div>
                                     <h3 className="text-md font-bold text-gray-800">Our Address</h3>
-                                    <p className="text-gray-600 text-sm">4834 Blackwell Street, SA</p>
+                                    <p className="text-gray-600 text-sm">20 Allée des Piboules, Résidence Les Belenos, 13800 Istres</p>
                                 </div>
                             </div>
 
@@ -44,7 +44,7 @@ export default function ContactArea() {
                                 </div>
                                 <div>
                                     <h3 className="text-md font-bold text-gray-800">Phone Number</h3>
-                                    <p className="text-gray-600 text-sm">907-323-6727</p>
+                                    <p className="text-gray-600 text-sm">+33662023969</p>
                                 </div>
                             </div>
 
@@ -57,7 +57,7 @@ export default function ContactArea() {
                                 </div>
                                 <div>
                                     <h3 className="text-md font-bold text-gray-800">Email Address</h3>
-                                    <p className="text-gray-600 text-sm">admin@hmail.com</p>
+                                    <p className="text-gray-600 text-sm">info@aquaterrabass.com</p>
                                 </div>
                             </div>
                         </div>
